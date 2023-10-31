@@ -35,3 +35,5 @@ contains manually defined DNS entries that allows computer to route network traf
 # Resources
 
 -   <https://en.wikipedia.org/wiki/Hosts_(file)>
+
+          
